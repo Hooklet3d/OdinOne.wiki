@@ -8,10 +8,25 @@ SainSmart solved this issue by using high quality components while also consolid
 
 * Natively supports full 1/32 Micro-stepping 
 * 12/24v Compatible 
-*
+* Current to heat bed MOSFET reduced to solve failure issue found on RAMPS 1.4
+* High quality fabrication and components
+* High quality wire terminals 
 
+## Board Configuration 
+
+The control board is well labeled so the connection of components can be done with relative ease.  **Always verify polarity when working with the controller to avoid damage** (the extruder heater and thermistors are polarity neutral).
+
+  
 
 
 ## Some Notes
 
+Although this board is very capable and well built, the SainSmart customer service is notoriously poor.  Keep this in mind while working with the board, and while dealing with SainSmart.  This board can be purchased from Amazon with a 2 year replacement warranty if this is a concern. 
+
 ## References 
+
+More information on the board can be found here:
+
+* http://rigidtalk.com/wiki/index.php?title=SainSmart_2in1
+* http://wiki.sainsmart.com/index.php/SainSmart_2-in-1_3D_Printer_Controller_Board_for_RepRap_Arduino_Betterthan_RAMPS#Marlin_Configuration.h
+
