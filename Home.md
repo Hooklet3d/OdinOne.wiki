@@ -9,7 +9,7 @@ This WIKI consolidates useful information about the Odin One Project and organiz
 
 Contents | 
 :-- | 
-[ Electronics ] | 
+[Electronics](https://github.com/Hooklet3d/OdinOne/wiki/Electronics) | 
 [ Hardware ] | 
 
 
