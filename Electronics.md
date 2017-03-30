@@ -4,4 +4,4 @@
 * [Stepper Drivers]
 * [End Stops]
 * [Stepper Motors]
-* [Z-Probe]
+* [Z-Probe](https://github.com/Hooklet3d/OdinOne/wiki/Z-Probe)
