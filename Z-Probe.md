@@ -12,6 +12,11 @@ The probe is standard equipment and has a functional power range of 6-36v— we 
 
 The probe itself has three color coded wires, they are as follows:
 
+Blue | Black | Brown |
+:-- | :--: | --: | 
+Ground | Signal | +12v |
+
+
 
 ## Configuration
 
