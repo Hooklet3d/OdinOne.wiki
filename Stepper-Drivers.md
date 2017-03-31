@@ -24,6 +24,12 @@ _Note: The max output of the DRV8825 is 2.2amps, so we cannot produce the max lo
 
 Using the tip of the multimeter (while grounded) gently turn the potentiometer observing the voltage as you go.  The target values for each axis are outlined below.
 
+Axis | Operational Range  | Max Setting | Output (amps)
+:-- | :--: | --: | --:
+X | 0.40 - 0.60V  | 0.62v | 1.2amps @0.6v
+Y | 0.40 - 0.60V  | 0.62v | 1.2amps @0.6v
+Z | 1.00 - 1.10v  | 1.10v | 2.2amps @1.1v
+E | 0.50 - 0.60v | 0.62v | 1.2amps @0.6v
 
 
 
