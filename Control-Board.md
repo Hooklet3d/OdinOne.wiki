@@ -1,4 +1,6 @@
-````# Control Board ````
+# Control Board
+
+![](https://github.com/Hooklet3d/OdinOne/blob/Mentos_RC/Dev_Docs/img/IMG_20170331_184212.jpg)
 
 The Odin One uses the SainSmart 2in1 Printer control board, this board can be purchased directly from SainSmart.  This is a very capable board and combines the circuitry of the [Arduino Mega 2560 R3]( https://www.arduino.cc/en/Main/arduinoBoardMega2560) with that of the [RAMPS 1.4](http://reprap.org/wiki/RAMPS_1.4).  The 2in1 board solves several critical issues present in the RAMPS 1.4, in general the RAMPS is prone to heating issues and since it's produced by a wide range of manufacturers commonly contains substandard components.  
 
@@ -37,6 +39,8 @@ The Odin One's micro-step configuration for each axis is as follows:
 X | Y | Z | E
 :-- | :--: | --: | --:
 1/32 | 1/32  | 1/32 | 1/16
+
+![](https://github.com/Hooklet3d/OdinOne/blob/Mentos_RC/Dev_Docs/img/IMG_20170331_184232.jpg)
 
 ____Note:____
 > > > > The steps for the extruder were reduced when auto bed level was implemented, there was no noticeable benefit to running the additional micro-steps.  With the additional z movements created during z correction tramming it made sense to reduce the micro-steps on the extruder.  
