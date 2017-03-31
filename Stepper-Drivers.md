@@ -31,5 +31,5 @@ Y | 0.40 - 0.60V  | 0.62v | 1.2amps @0.6v
 Z | 1.00 - 1.10v  | 1.10v | 2.2amps @1.1v
 E | 0.50 - 0.60v | 0.62v | 1.2amps @0.6v
 
-
+We can account for a .05 margin of error on all axis, however, running a higher rates increases the risk of thermal failure and may limit the life of the stepper driver.  
 
