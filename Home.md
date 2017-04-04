@@ -12,7 +12,7 @@ Contents |
 :-- | 
 [Electronics](https://github.com/Hooklet3d/OdinOne/wiki/Electronics) | 
 [ Hardware ] | 
-[ Guides ] |
+[ Guides ] |(https://github.com/Hooklet3d/OdinOne/wiki/Guides)
 
  
 
