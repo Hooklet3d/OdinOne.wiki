@@ -45,11 +45,18 @@ Select the correction settings for the Arduino UNO under the tools section and f
 
 Disconnect the UNO from your computer and patch the necessary pins together as follows:
 
-GND  ---  GND  // RESET  ---  10
-MOSI ---  11   //  SCK  ---   13
-VCC  ---  5v   //  MISO ---   12
+Sainsmart ICSP Header Pin | Uno Pin 
+:-- | :--: 
+GND | GND  
+MOSI | 11  
+VCC | 5v  
+RESET | 10 
+SCK | 13 
+MISO | 12 
 
+It will look something like this...
 
+![](https://github.com/Hooklet3d/OdinOne/blob/Mentos_RC/Dev_Docs/img/IMG_20170403_193029.jpg)
 
 ### Step 4:
 
