@@ -76,7 +76,7 @@ This will compile and upload the firmware, you will notice rapidly blinking ligh
 
 ![](https://github.com/Hooklet3d/OdinOne/blob/Mentos_RC/Dev_Docs/img/ard_upload_complete.png)
 
-At this point your machine has been updated with the most current firmware.  You can reset your machine settings to those found in the firmware’s configuration by navigating to ‘restore failsafe’ from the LCD This will overwrite your saved settings then selecting ‘store memory’.  
+At this point your machine has been updated with the most current firmware.  You can reset your machine settings to those found in the firmware’s configuration by navigating to ‘restore failsafe’ from the LCD, **this will overwrite your saved settings** then selecting ‘store memory’.  
 
 ## Marlin Links
 
