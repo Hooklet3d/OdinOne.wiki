@@ -27,7 +27,10 @@ This section deals with all of parts and functions of the machine related to the
 This section is a assortment of guides, these guides are intended to outline a specific process or the calibration of a specific component. 
 
 
+## TODO
 
- 
+* Getting Started Guide
+* Bed Leveling Guide
+* Prusa Slic3r Guide (include profile) 
 
  
