@@ -32,5 +32,6 @@ This section is a assortment of guides, these guides are intended to outline a s
 * Getting Started Guide
 * Bed Leveling Guide
 * Prusa Slic3r Guide (include profile) 
+* LCD Menu Overview 
 
  
