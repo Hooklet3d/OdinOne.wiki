@@ -76,7 +76,7 @@ For the next step we will be using the scraper to aid in the application of the 
 
 ### Step 4:  Apply new PEI surface
 
-**Some Thought*** _this can be tricky, and you only really get one shot at it.  Once the adhesive hits the bed it's unlikely you will be able to pull it back without damaging the material_
+**Some Thoughts*** _this can be tricky, and you only really get one shot at it.  Once the adhesive hits the bed it's unlikely you will be able to pull it back without damaging the material_
 
 _Remember that 3d printers work in small layers so the smallest imperfections can cause large issues; also, if your 3d printer is equipped with auto bed leveling (via induction probe) like the Odin One is, the system can only detect imperfections on the metallic surface below the PEI so anything above that is unknown.  If is very important the PEI remains as flat as possible._
 
@@ -90,7 +90,7 @@ _If you wish you may heat your bed to a low temp at this point._
 
 * Making sure your hands are clean, carefully peel back about 1/4in of the backing tape on the PEI.
 
-* Carefully align the exposed edge to the edge of the bed using the bed edge as a guide. ** It is very important that we start straight as we cannot correct once we start moving**
+* Carefully align the exposed edge to the edge of the bed using the bed edge as a guide. **It is very important that we start straight as we cannot correct once we start moving**
 
 * Now, while pressing the scraper firmly against the surface while gently pulling it toward your self, make sure your are evenly working the scraper left-and-right to maintain an even application.  ** You May need to help the backing by gently pulling it toward you, however, once you get moving the backing should roll off on its own.   
 
