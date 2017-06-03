@@ -21,4 +21,4 @@ Once you have installed and opened Repetier move to the next step.
 
 ## Odin One Factory Files 
 
-Now we will get the factory config files for the Odin One and add them to the slicer, these setting contain predefined settings tuned for your printer.  Download the configuration bundle here.  
+Now we will get the factory config files for the Odin One and add them to the slicer, these setting contain predefined settings tuned for your printer.  Download the configuration bundle here. http://gofile.me/2K63U/SA3hTksKe 
