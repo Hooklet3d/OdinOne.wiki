@@ -6,6 +6,8 @@ This will guide you through starting your first print.  We will complete the fol
 * Load Filament
 * Start Print
 
+_Note: All test files provided for you are sliced for PLA_
+
 ## Step 1:  Preheat Extruder
 
 _Before we begin remember to be cautious while working with the machine when heated, the extruder specifically gets very hot and will burn you immediately if touched_
@@ -34,9 +36,23 @@ _Tip: if your filament is curled, straighten the end out slightly to help make t
 
 You will feel a small amount of resistance after passing the filament through the thermal break, with a small amount of force you should feel the filament slowly feed (melt) - you should observe a small 'noodle' of plastic extrude from the end of the nozzle.  
 
-## Wrap up:
+### Wrap up:
 
 At this point your filament is loaded, it's good practice to not leave your extruder heated while not printing so you should put the printer into cool down mode by doing the following:
 
 Using the LCD navigate to the following path:  Prepare > Cooldown
+
+## Step 3: Start Print
+
+Now that the machine is loaded with filament we can start our first print.
+
+Using the LCD navigate to the following path: Print From SD > Marvin_PLA.gcode
+
+Once you select this file, the printer will begin to heat.
+
+### What to Expect:
+
+Once the printer is heated it will home itself and perform the auto bed level routine (you will see your printer probe several points on the bed).  When the bed level routine has completed the print will begin.  
+
+_Tip: If during heating an unusual amount of filament oozes from the extruder it can be removed using a tweezers or similar tool._
 
