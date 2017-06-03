@@ -57,3 +57,11 @@ Once the printer is heated it will home itself and perform the auto bed level ro
 _Tip: If during heating an unusual amount of filament oozes from the extruder it can be removed using a tweezers or similar tool._
 
 If all goes as planned the result should be your first 3d print, congratulations.  
+
+## Removing Your Print
+
+**Your printer has a PEI surface which helps prints stick to the bed, keep in mind that this surface is very thin.  Do not use sharp objects while removing prints, this will damage the PEI surface which will need to be replaced.**  
+
+Once your print is finished, wait for the bed to fully cool before removing your print, this makes it easier to remove and reduces the chance of damaging the PEI surface.  
+
+Small prints can usually be removed by hand without the need for tools, however, for larger prints you may need to use the print removal tool provided or something similar.  
