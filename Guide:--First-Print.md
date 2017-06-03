@@ -1,0 +1,42 @@
+# Guide:  First Print
+
+This will guide you through starting your first print.  We will complete the following:
+
+* Preheat Extruder
+* Load Filament
+* Start Print
+
+## Step 1:  Preheat Extruder
+
+_Before we begin remember to be cautious while working with the machine when heated, the extruder specifically gets very hot and will burn you immediately if touched_
+
+**Preheat Method 1**
+
+Using the LCD navigate to preheat via the following path.  Prepare > Preheat PLA > Preheat PLA 
+
+_This will preheat both the hot end and the bed to the programmed PLA temps_
+
+**Preheat Method 2**
+
+Using the LCD navigate to the following path:  Control > Temperature > Nozzle > _Scroll to desired temp and press: 195 is a good loading temp for PLA_
+
+## Step 2:  Load Filament
+
+Once the extruder is at temp you may load filament into the extruder.  
+
+ **Be sure not to accedentally touch the heat block - if you heated using method 1 the bed will also be hot**
+
+_Tip: Many users find it useful to snip the end of the filament into a point prior to loading, this can make it easier to manually feed_
+
+After running the filament through the white PTFE guide tube of your printer, load filament by depressing the lever on your extruder with one hand and gently guiding the filament into the top of the extruder with the other.  
+
+_Tip: if your filament is curled, straighten the end out slightly to help make the process easier._
+
+You will feel a small amount of resistance after passing the filament through the thermal break, with a small amount of force you should feel the filament slowly feed (melt) - you should observe a small 'noodle' of plastic extrude from the end of the nozzle.  
+
+## Wrap up:
+
+At this point your filament is loaded, it's good practice to not leave your extruder heated while not printing so you should put the printer into cool down mode by doing the following:
+
+Using the LCD navigate to the following path:  Prepare > Cooldown
+
