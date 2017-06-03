@@ -56,3 +56,4 @@ Once the printer is heated it will home itself and perform the auto bed level ro
 
 _Tip: If during heating an unusual amount of filament oozes from the extruder it can be removed using a tweezers or similar tool._
 
+If all goes as planned the result should be your first 3d print, congratulations.  
