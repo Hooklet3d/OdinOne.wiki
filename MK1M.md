@@ -9,6 +9,36 @@ The MK1M build is very similar to the MK1 build, however, some steps have been d
 
 > Verify your wiring is correct prior to powering on the printer.  Take special note of the 12v sections of the board this includes the main power in and the auxiliary power rails (where the Part Fan and Prove VCC are connected).  Likewise, ensure the bed is bed is connected correctly, in this case RED is the POS and BLK is the GRD.   
 
+Once you have verified your wiring you may turn on power to the printer using the switch located on the PSU.  You should see the LCD turn on. 
+
+### Endstops
+
+When the end-stops are not trigged the the end-stop LED will be illuminated.  Using a piece of paper or other object test the end-stops by placing the object within the detection zone — the LED should go out.  
+
+### Probe
+
+Test your Z-Probe by placing a metallic object below the blue sensor.  You should see the LED on the top of the Z-Probe illuminate.  
+
+### Crossbeam
+
+Verify that your crossbeam is straight, either by eye or by advancing the crossbeam to the top of the printer (resting it against the Upper 90 Supports.  **_If you use this option, be sure to lower the crossbeam ~10mm before issuing a homing command as it will lift prior to homing (Safe Homing Feature)_**  
+
+### Homing 
+
+> When performing the first homing of the printer, be ready to either turn off the power via the PSU or hit the emergency stop located to the left of the selection dial on the LCD.  
+
+Using the LCD, navigate to Prepare / Auto Home or issue G28 via a Slicer terminal.  Your printer should home itself.  
+
+###  Movement 
+
+Verify full movement of the printer by performing the auto bed level (ABL) routine.
+
+> Always make sure the machine is homed prior to issuing the ABL command 
+
+Via the LCD navigate to Prepare / Auto Level.
+
+Via Slicer issue command G29.
+
 ## Loading
 ## First Print
 ## Notes
