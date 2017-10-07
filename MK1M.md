@@ -7,7 +7,7 @@ The MK1M build is very similar to the MK1 build, however, some steps have been d
 
 ### Power
 
-> Verify your wiring is correct prior to powering on the printer.  Take special note of the 12v sections of the board
+> Verify your wiring is correct prior to powering on the printer.  Take special note of the 12v sections of the board this includes the main power in and the auxiliary power rails (where the Part Fan and Prove VCC are connected).  Likewise, ensure the bed is bed is connected correctly, in this case RED is the POS and BLK is the GRD.   
 
 ## Loading
 ## First Print
