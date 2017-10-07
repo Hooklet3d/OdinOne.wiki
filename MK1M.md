@@ -2,7 +2,9 @@
 ## Disclaimers 
 > Some speed settings in the firmware are currently reduced, they will be increased as they become stable.
 
-> Some issues relating to extruder feed rate and extruder skipping are known and being worked out on the MK1M.  The current build is stable, however, excessive speed or retraction may cause issues.  These seem to all be firmware related at this point and will be patched as they are resolved.  
+> Some issues relating to extruder feed rate and extruder skipping are known and being worked out on the MK1M.  The current build is stable, however, excessive speed or retraction may cause issues.  These seem to all be firmware related at this point and will be patched as they are resolved. 
+
+> The MK1M's all-metal extruder assembly has been machined with very tight tolerances.  This creates a very accurate extrusion system, however, it is very sensitive to extrusion and speed ratios.  In other words, the Bowden extruder assembly on the MK1M is not tolerant when it comes to settings that force over / under extrusion.   
 
 ## Build
 
