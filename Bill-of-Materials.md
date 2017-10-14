@@ -6,4 +6,11 @@ This page outlines the materials needed to assemble an Odin MK1M from scratch. T
 ## Printed Parts
 
 ### Frame
- 
+Part | Quantity | Material | Color
+:-- | :--: | --: | --:
+Base Front | 1  | PETG | BLK
+Base Rear| 1  | PETG | BLK
+Base Side | 2  | PETG | BLK
+Base Mid | 2 | PETG | BLK
+Upper 90 Right | 2 | PETG | BLK
+Upper 90 Left | 2 | PETG | BLK
