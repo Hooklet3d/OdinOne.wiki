@@ -14,3 +14,13 @@ Base Side | 2  | PETG | BLK
 Base Mid | 2 | PETG | BLK
 Upper 90 Right | 2 | PETG | BLK
 Upper 90 Left | 2 | PETG | BLK
+
+### CrossBeam
+Part | Quantity | Material | Color
+:-- | :--: | --: | --:
+Nextend Right | 1  | PETG | BLK
+Nextend Left| 1  | PETG | BLK
+X Nema Mount | 1  | PETG | BLK
+X Idler Mount | 1 | PETG | BLK
+8MM Spacer | 6 | PETG | BLK
+5mm Spacer | 1 | PETG | BLK
