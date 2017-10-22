@@ -18,6 +18,10 @@ Contents |
 
 > BOM includes only parts new to the MK1M, parts you will recover from your MK1 are excluded.  
 
+### Printed Parts
+
+### Hardware
+
 # Assembly Prep
 ## MK1 Disassembly
 ## Extruder
