@@ -15,3 +15,12 @@ Contents |
 
 ***
 ## Bill of Materials 
+# Assembly Prep
+## MK1 Disassembly
+## Extruder
+## Gantry
+## Controller
+## Base Side
+## Bowden Drive
+## X Z Support
+
